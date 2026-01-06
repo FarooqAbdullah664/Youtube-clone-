@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f9f9f9;
+}
+
+.material-icons {
+  color: rgb(96, 96, 96);
+}
+
+/* Main Container */
+.main {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  padding: 0 20px;
+  background-color: white;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.header__left {
+  display: flex;
+  align-items: center;
+}
+
+.header__left img {
+  width: 100px;
+  margin-left: 15px;
+}
+
+.header i {
+  padding: 0px 10px;
+  cursor: pointer;
+  font-size: 24px;
+}
+
+.header__search form {
+  display: flex;
+  height: 35px;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.header__search input {
+  width: 400px;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.header__search button {
+  width: 60px;
+  background-color: #f8f8f8;
+  border: none;
+  cursor: pointer;
+}
+
+.header__icons i {
+  padding: 0 10px;
+  cursor: pointer;
+  font-size: 26px;
+}
+
+/* Main Body */
+.mainBody {
+  display: flex;
+  height: calc(100vh - 70px);
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background-color: white;
+  overflow-y: auto;
+  border-right: 1px solid #e5e5e5;
+}
+
+.sidebar__categories {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 0;
+}
+
+.sidebar__category {
+  display: flex;
+  align-items: center;
+  padding: 12px 25px;
+  transition: background-color 0.2s ease;
+}
+
+.sidebar__category span {
+  margin-left: 15px;
+  text-transform: capitalize;
+}
+
+.sidebar__category:hover {
+  background-color: #e5e5e5;
+  cursor: pointer;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background-color: #e5e5e5;
+  margin: 10px 0;
+}
+
+.videos {
+  flex: 1;
+  background-color: #f9f9f9;
+  padding: 20px 25px;
+  overflow-y: auto;
+}
+
+.videos__container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px 15px;
+}
+
+.video {
+  width: 100%;
+  cursor: pointer;
+}
+
+.video__thumbnail {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.video__info {
+  display: flex;
+  margin-top: 10px;
+}
+
+.channel__icon {
+  width: 36px;
+  height: 36px;
+   border-radius: 50%;
+  margin-right: 12px;
+}
+
+.video__text h4 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.video__text p {
+  font-size: 14px;
+  color: #606060;
+}
+
+
